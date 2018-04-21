@@ -2,9 +2,10 @@
 
 <img src="https://lh5.googleusercontent.com/eiWsgr-7O_ycUYzGXz1qTbCa5vMYrjbzNXwbqhqed-YmNsH5i6t-m0oV6riXNTFuxp_8v9zRLoDT9LbYKAg6u0u9QgeG93R60Jfv5sphUv_2rIc19qqnvYPtDScCIrU00bDnKQ1J" width="100">
 
-Gallica is an android reader made for one of the popular forum: HKGalden. It is the first and the only project I have ever done at the moment, which providing a user-friendly interface to interact with the forum, comes with some additional functions to improve user experience. It is a continuing project.
+Gallica is an android reader made for one of the popular forum: HKGalden. Providing a user-friendly interface interacting with the forum, comes with some additional functions to improve user experience. It is a continuing project.
  
-Update 2016: 
+Update 2016:
+
 Unfortunately, Gallica has been suspended from PlayStore due to some sexually explicit user generated content on the forum that was out of my control. Meanwhile I cannot spare time to maintain it anymore, so it is no longer available on the PlayStore.
 
 # Functionality
