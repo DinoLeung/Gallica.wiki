@@ -1,0 +1,1 @@
+Unfortunately, Gallica has been suspended from PlayStore due to some sexually explicit user generated content on the forum that was out of my control. Meanwhile I cannot spare time to maintain it anymore, so it is no longer available on the PlayStore.
